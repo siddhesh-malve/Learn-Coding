@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- LEFT: Illustration + Carousel -->
+  <div class="left-panel">
+    <img class="illustration" src="assets/Surgical setting with an automated CPR machine 1.png" alt="Illustration" />
+    <h2>Manage Your Healthcare Seamlessly</h2>
+    <p>Track patients, manage clinics, and improve care.</p>
+  </div>
+
+  <!-- RIGHT: Form -->
+  <div class="right-panel">
+  <div class="logincard">
+
+    <div class="logo"> <img src="assets/Max-Healthcare-logo_logoshape 1 (2).png" alt="Max Healthcare Logo"></div>
+
+    <h2>Create your account</h2>
+    <p class="subtext">Enter your details to get started</p>
+
+    <form id="loginForm">
+
+      <!-- Email -->
+      <div class="form-group">
+        <label class="required">Email</label>
+        <input class="required" type="email" id="email" placeholder="Enter your Email" />
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <!-- Password -->
+        <div class="form-group">
+        <label class="required">Password</label>
+        <input class="required" type="password" id="password" placeholder="Enter strong Password" />
+        <small class="error" id="passwordError"></small>
+      </div>
+
+      <!-- Forgot -->
+      <div class="form-options">
+        <a href="forgot-password.html">Forgot password?</a>
+      </div>
+
+      <!-- Submit -->
+      <button class="btn btn-primary" type="submit">Create Account <a href="clinic-setup.html"></a></button>
+
+      <!-- Divider -->
+      <div class="divider">OR</div>
+
+      <!-- Google -->
+      <button class="btn-google" type="button"> <img src="assets/Google-logo.png" alt="Google Logo"> Signup with Google
+      </button>
+
+      <!-- Terms -->
+      <p class="terms">
+        By continuing, you agree to 
+        <a href="#">Terms & Conditions</a> and 
+        <a href="#">Privacy Policy</a>
+      </p>
+
+    </form>
+
+  </div>
+ </div>
+
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>

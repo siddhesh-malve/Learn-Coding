@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clinic Setup</title>
+  <link rel="stylesheet" href="css/styles.css" />
+
+</head>
+
+<body>
+<div class="container">
+
+  <!-- LEFT: Illustration + Carousel -->
+  <div class="left-panel">
+    <img class="illustration" src="assets/Surgical setting with an automated CPR machine 1.png" alt="Illustration" />
+    <h2>Manage Your Healthcare Seamlessly</h2>
+    <p>Track patients, manage clinics, and improve care.</p>
+  </div>
+
+  <!-- RIGHT PANEL -->
+<div class="setup-right-panel">
+
+  <!-- Step 1: Profile -->
+  <div class="step-content active" id="step1">
+
+    <h2>Step 1: Setup Clinic Admin Profile</h2>
+    <p>Provide your details to get started</p>
+
+    <!-- Profile Upload -->
+<div class="profile-upload">
+
+  <div class="profile-preview">
+
+    <img
+      id="profilePreview"
+      src=""
+      alt="Profile Preview"
+    />
+
+    <span id="uploadPlaceholder">+</span>
+
+  </div>
+
+  <input
+    type="file"
+    id="profileImage"
+    accept="image/*"
+  />
+
+  <button
+    type="button"
+    id="removeImage"
+  >
+    Remove
+  </button>
+
+</div>
+
+  <!-- First Name -->
+  <div class="form-group">
+    <label class="required">First Name</label>
+
+    <input
+      type="text"
+      id="firstName"
+      placeholder="Enter first name"
+    />
+
+    <div class="error" id="firstNameError"></div>
+  </div>
+
+  <!-- Last Name -->
+  <div class="form-group">
+    <label class="required">Last Name</label>
+
+    <input
+      type="text"
+      id="lastName"
+      placeholder="Enter last name"
+    />
+
+    <div class="error" id="lastNameError"></div>
+   </div>
+
+
+
+    <div class="form-group">
+   <label class="required">Mobile Phone</label>
+
+   <input
+    type="text"
+    id="phone"
+    placeholder="+1-212-456-7890"
+    maxlength="15"
+   />
+
+   <div class="error" id="phoneError"></div>
+   </div>
+
+    <div class="form-group">
+      <label class="required">Role</label>
+      <select id="role">
+        <option value="">Select role</option>
+        <option>Admin</option>
+        <option>Doctor</option>
+        <option>Manager</option>
+      </select>
+    </div>
+
+    <!-- Locations Stepper -->
+    <div class="form-group">
+      <label>No. of Locations</label>
+      <div class="stepper-input">
+        <button type="button" id="decrease">-</button>
+        <input type="text" id="locations" value="1" readonly />
+        <button type="button" id="increase">+</button>
+      </div>
+    </div>
+
+    <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+
+  </div>
+
+  <!-- ================= STEP 2 ================= -->
+<div class="step-content" id="step2">
+
+  
+    <h2>Step 2: Upload Documents</h2>
+    <p>Please upload required documents</p>
+
+    <!-- ID Proof -->
+    <div class="form-group">
+      <label class="required">Upload ID Proof</label>
+
+      <div class="file-upload">
+        <input type="file" id="idProof">
+        <button type="button" id="removeIdProof" class="remove-btn">
+          Remove
+        </button>
+      </div>
+
+      <div id="idPreview"></div>
+    </div>
+
+    <!-- License -->
+    <div class="form-group">
+      <label class="required">Upload License</label>
+
+      <div class="file-upload">
+        <input type="file" id="license">
+        <button type="button" id="removeLicense" class="remove-btn">
+          Remove
+        </button>
+      </div>
+
+      <div id="licensePreview"></div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="button-group">
+
+      <button
+        type="button"
+        class="btn btn-secondary"
+        id="backBtn"
+      >
+        Back
+      </button>
+
+      <button
+        type="button"
+        class="btn btn-primary"
+        id="submitBtn"
+      >
+        Submit
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="js/clinic.js"></script>  
+</body>
+</html>
