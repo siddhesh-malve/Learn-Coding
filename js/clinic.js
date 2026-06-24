@@ -8,8 +8,6 @@ const backBtn = document.getElementById("backBtn");
 const step1 = document.getElementById("step1");
 const step2 = document.getElementById("step2");
 
-const step1Indicator = document.getElementById("step1Indicator");
-const step2Indicator = document.getElementById("step2Indicator");
 
 // FORM INPUTS
 const firstName = document.getElementById("firstName");
@@ -39,31 +37,15 @@ const submitBtn = document.getElementById("submitBtn");
 // ===============================
 
 nextBtn.addEventListener("click", function () {
-
   step1.classList.remove("active");
   step2.classList.add("active");
-
-  step1Indicator.classList.remove("active");
-  step2Indicator.classList.add("active");
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 backBtn.addEventListener("click", function () {
-
   step2.classList.remove("active");
   step1.classList.add("active");
-
-  step2Indicator.classList.remove("active");
-  step1Indicator.classList.add("active");
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 // ===============================
